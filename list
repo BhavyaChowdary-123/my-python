@@ -1,0 +1,6 @@
+list1 = [5, 2, 9, 1]
+list2 = [8, 3, 7, 4]
+merged_list=list1+list2
+print("merged:",merged_list)
+merged_list.sort()
+print("sorted:",merged_list)

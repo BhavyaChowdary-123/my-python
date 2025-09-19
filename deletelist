@@ -1,0 +1,6 @@
+list1=list(map(int,input().split()))
+list1=[]
+for i in range(list1):
+    if i not in list1:
+        list1.append()
+        print(list1)

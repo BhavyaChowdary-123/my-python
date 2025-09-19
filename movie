@@ -1,0 +1,13 @@
+age=int(input())
+if(age<18):
+    print("You're not allowed")
+elif(age>18):
+    print("You're allowed")
+    if(age>75):
+        print("it is risk for your life")
+    elif(age>40):
+        print("panic attack")
+    elif(age>25):
+        print("dont make newsense")
+    else:
+        print("dont scream")     

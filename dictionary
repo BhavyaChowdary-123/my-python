@@ -1,0 +1,3 @@
+students = {"site": 85, "akash": 92, "avansh": 78,"honey": 95, "mallesh": 70, "mani": 78}
+for name in students:
+    print(name,students[name])   

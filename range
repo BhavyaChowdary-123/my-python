@@ -1,0 +1,12 @@
+# for i in range(1,5):
+#     for i<3:
+#         break
+#      print(i)
+# count=0
+# while count<5:
+#     count+=1
+#     if count==3:
+#         break
+#     
+for i in range(1,6):
+    if i%2

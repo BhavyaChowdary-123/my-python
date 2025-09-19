@@ -1,0 +1,12 @@
+n=int(input("enter a number:"))
+square=n*n
+sum_of_digits=0
+temp=square
+while temp>0:
+    digits=temp%10
+    sum_of_digits=digits
+    temp//=10
+    if sum_of_digits==n:
+        print(n,"is a neon number")
+    else:
+        print(n,"is not a neon number")

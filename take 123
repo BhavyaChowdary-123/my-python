@@ -1,0 +1,7 @@
+# num=123
+# total = sum(int(digit) for digit in str(num))
+# print(num)
+
+num = 123
+digits = [d for d in str(num)]
+print("+".join(digits))

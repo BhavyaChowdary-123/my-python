@@ -1,0 +1,83 @@
+###
+# s=lambda n:n*n
+# n=int(input())
+# res=s(n)
+# print(res)
+
+# ###
+# f=lambda a,b:a+b
+# n=int(input())
+# m=int(input())
+# result=f(n,m)
+# print(result)
+
+###
+# def even(n):
+#     return n%2==0
+# nums=[1,2,3,4,5,6,7,8,9,10]                              # WITH USING FILTER
+# evens=list(filter(even,nums))
+# print(evens)
+
+### 
+# nums=[1,2,3,4,5,6,7,8,9,10]
+# evens=list(filter(lambda n:n%2==0,nums))                        # WITHOUT FILTER USING LAMBDA
+# print(evens)
+
+### MAP
+# def update(n):
+#     return n*2
+# nums=[1,2,3,4,5,6,7,8,9,10]
+# evens=list(filter(lambda n:n%2==0,nums)) 
+# doubles=list(map(update,evens))
+# print(doubles)
+
+##
+# nums=[1,2,3,4,5,6,7,8,9,10]
+# evens=list(filter(lambda n:n%2==0,nums)) 
+# doubles=list(map(update,evens))
+# print(doubles)
+
+###
+# from functools import reduce
+# nums=[1,2,3,4,5,6,7,8,9,10]
+# evens=list(filter(lambda n:n%2==0,nums)) 
+# doubles=list(map(lambda n:n*2, evens))
+# num=reduce(lambda a,b:a+b,doubles)
+# print(doubles)
+# print(num)
+
+### addition of two numbers
+
+# def add2umbers(a,b):
+#     result=a+b
+# print("sum of result:",result)
+# add2numbers(10,20)
+
+## even or odd
+# def check_even_odd(n):
+#     if n%2==0:
+#         print("even")
+#     else:
+#         print("odd")
+
+
+
+ ### cubes of numbers using function
+# def cubes(n):
+#     return n*n*n
+# a=int(input())
+# result=cubes(a)
+# print(result)
+
+# greatest of three numbers
+def greatest(a,b,c):
+    if a>=b and a>=c:
+        print(a,"is greatest")
+    elif b>=a and b>=c:
+        print(b,"is greatest")
+    else:
+        print(c,"is greatest")
+a=int(input("enter first number:"))
+b=int(input("enter second number:"))
+c=int(input("enter third number:"))
+greatest(a,b,c)

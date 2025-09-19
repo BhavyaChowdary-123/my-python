@@ -1,0 +1,11 @@
+n=int(input("Enter a number:"))
+sum=0
+temp=n
+while n!=0:
+    d=n%10
+    sum+=d
+    n=n//10
+if(temp%sum)==0:
+    print("It is a niven number")
+else:
+    print("It is not a niven number")

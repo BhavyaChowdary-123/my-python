@@ -1,0 +1,32 @@
+# nums = [5, 2, 9, 1, 7, 3]
+
+# print("Ascending:", sorted(nums))
+# print("descending:",sorted(nums,reverse=True))
+
+# nums = [5, 2, 9, 1, 7, 3]
+# l=(8,5,9,3,7,9,8,7,6,4,5,3)
+# l1=[]
+# l2=[]
+# for x in  l:
+#     if x%2==0:
+#      l1.append(x)
+#      l1.sort()
+#     else:
+#      l2.append(x)
+#      l2.sort()
+#      l2.reverse()
+# print(l1,l2)
+# print(l1+l2)
+
+# using single list
+l=[3,5,11,2,8,6,4,7]
+even =[]
+odd=[]
+for x in l:
+    if x%2==0:
+        even.append(x)
+    else:
+        odd.append(x)
+        print("original numbers:",l)
+        print("even numbers:",even)
+        print("print odd numbers:")

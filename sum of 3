@@ -1,0 +1,4 @@
+num=[1,2,4,5,7,8]
+num.sort()
+sum_of_three_min=num[0]+num[3]+num[2]
+print("sum of three smallest numbers:",sum_of_three_min)

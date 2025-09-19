@@ -1,0 +1,5 @@
+n=int(input("enter the friend house position:"))
+steps=n//5
+if n%5!=0:
+    steps+=1
+    print("minimum steps:",steps)

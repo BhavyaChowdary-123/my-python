@@ -1,0 +1,64 @@
+# def num(n):
+#     if n==0:
+#         return                                           # HEAD RECURSION
+#     num(n-1)
+#     print(n,end="")
+# n=int(input())
+# num(n)
+
+# # TAIL RECURSION
+# def nums(n):
+#     if n==0:
+#         return
+#     print(n,end="")
+#     nums(n-1)
+# n=int(input())
+# nums(n)
+
+# def nums(n):
+#     if n==0:
+#          return
+#     print(n,end="")
+#     nums(n-1)
+#     if n!=1:
+#         print(n,end="")
+# n=int(input())
+# nums(n)
+
+
+# print 1 to n in recursion
+# def print1to(n):
+#     if n==0:
+#         return
+#     print1to(n-1)
+#     print(n,end="")
+# n=int(input())
+# print1to(n)
+
+#print factorial in recursion
+# def fact(n):
+#     if n==0 or n==1:
+#         return 1
+#     else:
+#       return n*fact(n-1)
+# n=int(input("enter a number:"))
+# print(fact(n))
+
+# reverse a interger using recursion
+# def  rev_num(n,rev=0):
+#     if n==0:
+#         return rev
+#     return rev_num(n//10,rev*10+n%10)
+# n=int(input())
+# print(rev_num(n))
+
+
+# gv input is perfect is square or not in recursion
+def is_perfect_square(n, i=1):
+    if i * i == n:     
+        return True                                             # TRYYYYYYY  AGAIN OWN
+    if i * i > n:     
+        return False
+    return is_perfect_square(n, i + 1) 
+n=int(input())
+print(is_perfect_square(n))

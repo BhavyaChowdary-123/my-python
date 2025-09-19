@@ -1,0 +1,148 @@
+# text = input("Enter a word: ")
+# vowels = "aeiouAEIOU"
+
+# for char in text:                                      # check vowl r constants
+#     if char in vowels:
+#         print(char, "is a vowel")
+#     else:
+#         print(char, "is a consonant")
+
+# s=input()
+# c=0
+# a=0
+# v="aeiouAEIOU"
+# for char in s:
+#     if char in v:                                  # COUNT VOWELS ND CONSONANTA
+#         a+=1
+# print(c,a)
+
+#space replacing
+# s=input()
+# s=s.replace("","_")
+# print(s)
+
+# without spaces
+# s=input()
+# s1=" "
+# for char in s:
+#     if char.isspace():
+#         s1 +=""
+#     else:
+#         s1+=char
+#     print(s1)
+
+
+# print first letter as uppercase
+# s=input("enter string")
+# s=s.title()
+# print(s)
+
+# print first letter as uppercase
+# s=input("enter a sentence:")
+# s1=s.capitalize()
+# print(s1)
+
+# convert each word in a sentence first letter to uppercase
+# s=input("enter a sentence:")
+# words=s.split()
+# res=' '
+# for word in words:
+#     cap=word[0].upper()+word[:1]
+#     res=res+' '+cap
+# print(res)
+
+# reverse a string without slicing
+# s=input("enter a string:")
+# s1=' '
+# for i in range(len(s)-1,-1,-1):
+#     s1+=s[i]
+# print(s1)
+
+# length of longest word in a sentence and print it
+# s=input("enter a string:")
+# words=s.split()
+# longest=0
+# for words in words:
+#     if len(words)>longest:
+#         longest=len(words)
+# print("longest word is:",words)
+
+# s = input("Enter a string: ")
+# words = s.split()
+# longest_word = max(words,  key=len)
+# print("Longest word is:", longest_word)
+# print("Length of longest word is:", len(longest_word))
+
+# palindrome
+# s = input("Enter a string: ")
+# if s == s[::-1]:
+#     print("Palindrome")
+# else:
+#     print("Not a palindrome")
+
+# most frequent character in string
+# s=input("enter a string:")
+# d={}
+# for i in s:
+#     if i in d:
+#         d[i]+=1
+#     else:
+#         d[i]=1
+#         most_frequent=max(d,key=d.get)
+# print(most_frequent,"=",d[most_frequent])
+# print(d)
+
+
+# remove duplicates in a string
+# s=input("enter a string:")
+# s1=' '
+# for char in s:
+#     if char not in s1:
+#         s1+=char
+# print(s1)
+
+
+# password validator
+# s = input("Enter the password: ")
+# lc, lu, lwc, dc, spc, cc = 1, 1, 1, 1, 1, 0  
+# if len(s) < 6 or len(s) > 22:
+#     print("Password length must be between 6 and 22")
+# else:
+#     for i in range(len(s)):
+#         if s[i].islower():
+#             lwc = 0
+#         elif s[i].isupper():
+#             lu = 0
+#         elif s[i].isdigit():
+#             dc = 0
+#         elif not s[i].isalnum(): 
+#             spc = 0
+#         if i < len(s)-1 and s[i] == s[i+1]:
+#             cc = 1
+
+#     fc = lc, lu, lwc, dc, spc, cc
+#     print("validation flags:", fc)
+
+# two pointers
+# s=input("enter the string:")
+# left, right = 0, len(s) - 1
+# palindrome =True
+# while left < right:
+#     if s[left] != s[right]:
+#         is_palindrome = False
+#         break
+#     left +=1
+#     right -=1
+#     if palindrome:
+#      print("Palindrome")
+# else:
+#      print("Not Palindrome")
+
+#roman to integer
+s=input("enter a roaman number")
+roman={'I':1,'M':1000,'V':5,'X':10,'L':50,'C':100,'D':500}
+total=0
+for i in range(len(s)):
+    if i>0 and roman[s[i]]>roman[s[i-1]]:
+
+
